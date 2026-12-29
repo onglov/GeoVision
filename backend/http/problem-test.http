@@ -1,0 +1,80 @@
+### 健康检查
+GET http://localhost:8080/api/health
+
+
+### 新建题目
+POST http://localhost:8080/api/problems
+Content-Type: application/json
+
+{
+  "title": "5×5×5 三方向贯穿孔",
+  "description": "测试保存一个 GeoVision 几何题目",
+  "boxSize": {
+    "x": 5,
+    "y": 5,
+    "z": 5
+  },
+  "operations": [
+    {
+      "id": "op-001",
+      "type": "through_hole",
+      "label": "1×1×5 贯穿孔",
+      "color": "#f97316",
+      "enabled": true,
+      "params": {
+        "axis": "x",
+        "crossSectionSize": [1, 1],
+        "crossSectionStart": [2, 2]
+      }
+    }
+  ],
+  "surfaceArea": 204,
+  "removedCount": 25,
+  "remainingCount": 100,
+  "visibility": "private"
+}
+
+
+### 查询题目列表
+GET http://localhost:8080/api/problems
+
+
+### 查询题目详情
+GET http://localhost:8080/api/problems/1
+
+
+### 更新题目
+PUT http://localhost:8080/api/problems/1
+Content-Type: application/json
+
+{
+  "title": "修改后的 5×5×5 三方向贯穿孔",
+  "description": "这是修改后的题目描述",
+  "boxSize": {
+    "x": 5,
+    "y": 5,
+    "z": 5
+  },
+  "operations": [
+    {
+      "id": "op-001",
+      "type": "through_hole",
+      "label": "修改后的贯穿孔",
+      "color": "#0ea5e9",
+      "enabled": true,
+      "params": {
+        "axis": "z",
+        "crossSectionSize": [1, 1],
+        "crossSectionStart": [2, 2]
+      }
+    }
+  ],
+  "surfaceArea": 180,
+  "removedCount": 5,
+  "remainingCount": 120,
+  "visibility": "private"
+}
+
+
+### 删除题目
+DELETE http://localhost:8080/api/problems/1

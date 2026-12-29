@@ -1,0 +1,20 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+
+spring:
+  application:
+    name: geovision-backend
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: "${DB_URL:jdbc:mysql://localhost:3306/geovision?serverTimezone=Asia/Shanghai}"
+    username: "${DB_USER:geovision}"
+    password: "${DB_PASSWORD:}"
+
+mybatis-plus:
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0

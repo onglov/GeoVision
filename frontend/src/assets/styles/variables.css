@@ -1,0 +1,18 @@
+:root {
+  --color-bg: #eef6fb;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7fbff;
+  --color-text: #153044;
+  --color-muted: #678094;
+  --color-border: #d9e8f2;
+  --color-primary: #1677c8;
+  --color-primary-dark: #0f5c9b;
+  --color-accent: #ffb020;
+  --color-success: #16a36b;
+  --shadow-panel: 0 18px 50px rgba(37, 77, 104, 0.12);
+  --radius-panel: 18px;
+  --radius-control: 12px;
+  --header-height: 68px;
+  --playback-height: 112px;
+  font-family: Inter, "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
